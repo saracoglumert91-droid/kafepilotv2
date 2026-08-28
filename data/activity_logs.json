@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1787940728414,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "AI_ÜRETİM",
+    "details": "Metin üretildi (Instagram Postu): ıce americano",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 21:12:08"
+  },
+  {
+    "id": 1787940727335,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "AI_ÜRETİM",
+    "details": "Metin üretildi (Instagram Postu): ıce americano",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 21:12:07"
+  },
+  {
+    "id": 1787940722155,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "AI_ÜRETİM",
+    "details": "Metin üretildi (Ürün Açıklaması): ıce americano",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 21:12:02"
+  },
+  {
+    "id": 1787939462147,
+    "user": "Mert Saraçoğlu",
+    "email": "-",
+    "action": "DOMAIN_SILME",
+    "details": "Domain silindi: ırmak cafe",
+    "extraInfo": "Silinen ID: 1787939347707",
+    "timestamp": "28.08.2026 20:51:02"
+  },
+  {
+    "id": 1787939347708,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "DOMAIN_EKLEME",
+    "details": "Özel domain eklendi: ırmak cafe",
+    "extraInfo": "İşletme: Irmak",
+    "timestamp": "28.08.2026 20:49:07"
+  },
+  {
+    "id": 1787939106774,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "AI_ÜRETİM",
+    "details": "Görsel üretildi: Ice AMERİCANO",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:45:06"
+  },
+  {
+    "id": 1787939076216,
+    "user": "Irmak",
+    "email": "saracoglumert91@gmail.com",
+    "action": "AYAR_GÜNCELLEME",
+    "details": "İşletme adı değiştirildi: Irmak",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:44:36"
+  },
+  {
+    "id": 1787938946127,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "ÜRÜN_EKLEME",
+    "details": "Yeni ürün eklendi: Mantı (150 TL) - Kategori: Mantılar",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:42:26"
+  },
+  {
+    "id": 1787938911095,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "MENÜ_GÜNCELLEME",
+    "details": "\"Cheesecake\" ürününün popülerlik durumu: Kaldırıldı",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:41:51"
+  },
+  {
+    "id": 1787938846612,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "ÜRÜN_SİLME",
+    "details": "Menüden ürün silindi: mantı (300 TL)",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:40:46"
+  },
+  {
+    "id": 1787938817090,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "ÜRÜN_EKLEME",
+    "details": "Yeni ürün eklendi: mantı (300 TL) - Kategori: mantılar",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:40:17"
+  },
+  {
+    "id": 1787938804345,
+    "user": "Mert Saraçoğlu",
+    "email": "saracoglumert91@gmail.com",
+    "action": "ÜRÜN_SİLME",
+    "details": "Menüden ürün silindi: mantı (250 TL)",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:40:04"
+  },
+  {
+    "id": 1787938635367,
+    "user": "Mert Saraçoğlu",
+    "email": "Belirtilmemiş",
+    "action": "URUN_EKLEME",
+    "details": "Yeni ürün eklendi: mantı (250 TL) - AI Görsel üretildi.",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:37:15"
+  },
+  {
+    "id": 1787938609228,
+    "user": "Mert Saraçoğlu",
+    "email": "Belirtilmemiş",
+    "action": "URUN_SILME",
+    "details": "Menüden ürün silindi: Sucuklu Yumurtalar",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:36:49"
+  },
+  {
+    "id": 1787938605320,
+    "user": "Mert Saraçoğlu",
+    "email": "Belirtilmemiş",
+    "action": "QR_KOD_OLUSTURMA",
+    "details": "Masa 1 için QR menü PDF oluşturuldu ve indirildi.",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:36:45"
+  },
+  {
+    "id": 1787938559725,
+    "user": "Mert Saraçoğlu",
+    "email": "Belirtilmemiş",
+    "action": "URUN_EKLEME",
+    "details": "Yeni ürün eklendi: Sucuklu Yumurtalar (250 TL) - AI Görsel üretildi.",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:35:59"
+  },
+  {
+    "id": 1787938519523,
+    "user": "Mert Saraçoğlu",
+    "email": "Belirtilmemiş",
+    "action": "AYAR_GUNCELLEME",
+    "details": "İşletme adı değiştirildi: Irmak",
+    "extraInfo": "-",
+    "timestamp": "28.08.2026 20:35:19"
+  },
+  {
+    "id": 1787938451836,
+    "user": "Mert Saraçoğlu",
+    "email": "Belirtilmemiş",
+    "action": "AI_URETIM",
+    "details": "Görsel üretildi: ice americano",
+    "timestamp": "28.08.2026 20:34:11"
+  },
+  {
+    "id": 1787938414966,
+    "user": "Mert Saraçoğlu",
+    "email": "Belirtilmemiş",
+    "action": "MENU_GUNCELLEME",
+    "details": "\"Americano\" ürününün popülerlik durumu: Kaldırıldı",
+    "timestamp": "28.08.2026 20:33:34"
+  },
+  {
+    "id": 1787938046614,
+    "user": "Danger.libertine35",
+    "action": "DOMAIN_EKLEME",
+    "details": "Özel domain eklendi: ziyasaracoglu",
+    "timestamp": "28.08.2026 20:27:26"
+  },
+  {
+    "id": 1787937156123,
+    "user": "Ziya Saraçoğlu",
+    "action": "DOMAIN_EKLEME",
+    "details": "Özel domain eklendi: ziyasaracogluet.com",
+    "timestamp": "28.08.2026 20:12:36"
+  },
+  {
+    "id": 1787937122533,
+    "user": "Mert Saraçoğlu",
+    "action": "DOMAIN_SILME",
+    "details": "Domain silindi: mert.com",
+    "timestamp": "28.08.2026 20:12:02"
+  },
+  {
+    "id": 1787937051520,
+    "user": "Mert Saraçoğlu",
+    "action": "HESAP_KAPATMA",
+    "details": "Masa 1 hesabı kapatıldı ve masa boşaltıldı.",
+    "timestamp": "28.08.2026 20:10:51"
+  },
+  {
+    "id": 1787937044725,
+    "user": "Mert Saraçoğlu",
+    "action": "DOMAIN_SILME",
+    "details": "Domain silindi: lumacafe",
+    "timestamp": "28.08.2026 20:10:44"
+  }
+]
